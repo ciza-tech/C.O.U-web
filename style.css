@@ -1,0 +1,327 @@
+/* ===============================
+   KYARUHANGA CHURCH OF UGANDA
+   STYLE.CSS
+================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#141920;
+    color:#333;
+    line-height:1.7;
+    
+}
+
+/* ===============================
+   HEADER
+================================== */
+
+header{
+    background:#003366;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo h2{
+    font-size:28px;
+}
+
+.logo p{
+    color:#ffd700;
+    font-size:14px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#ffd700;
+}
+
+/* ===============================
+   HERO
+================================== */
+
+.hero{
+    position:relative;
+}
+
+.hero img{
+    width:100%;
+    height:650px;
+    object-fit:cover;
+}
+
+.hero-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background:rgba(0,0,0,.55);
+    color:white;
+    padding:40px;
+    border-radius:10px;
+    text-align:center;
+    width:80%;
+}
+
+.hero-text h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:20px;
+}
+
+/* ===============================
+   BUTTON
+================================== */
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    background:#ffd700;
+    color:#003366;
+    padding:14px 30px;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:40px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:rgba(63, 4, 224, 0.822);
+}
+
+/* ===============================
+   SECTIONS
+================================== */
+
+section{
+    padding:70px 10%;
+}
+
+section h2{
+    text-align:center;
+    color:#003366;
+    margin-bottom:25px;
+    font-size:35px;
+}
+
+section p{
+    text-align:center;
+    font-size:18px;
+}
+
+/* ===============================
+   SERVICES
+================================== */
+
+.service-box{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.service-box div{
+    background:white;
+    width:250px;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 8px 18px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.service-box div:hover{
+    transform:translateY(-8px);
+}
+
+.service-box h3{
+    color:#003366;
+    margin-bottom:15px;
+}
+
+/* ===============================
+   MISSION
+================================== */
+
+.mission{
+    background:#eef4ff;
+    text-align:center;
+}
+
+.mission img{
+    width:350px;
+    max-width:100%;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,.25);
+    margin-bottom:25px;
+}
+
+/* ===============================
+   MINISTRIES
+================================== */
+
+.ministries ul{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    list-style:none;
+    margin-top:30px;
+}
+
+.ministries li{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    font-weight:bold;
+}
+
+/* ===============================
+   EVENTS
+================================== */
+
+.events{
+    background:#f0f8ff;
+}
+
+.event{
+    background:white;
+    margin:20px auto;
+    padding:25px;
+    border-left:8px solid #003366;
+    max-width:700px;
+    border-radius:8px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+/* ===============================
+   CONTACT
+================================== */
+
+.contact{
+    background:white;
+}
+
+.contact p{
+    margin:10px;
+}
+
+/* ===============================
+   FOOTER
+================================== */
+
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:35px;
+}
+
+footer h3{
+    color:#ffd700;
+}
+
+/* ===============================
+   ANIMATION
+================================== */
+
+.hero-text,
+.service-box div,
+.event,
+.ministries li,
+.mission img{
+    animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+
+from{
+    opacity:0;
+    transform:translateY(30px);
+}
+
+to{
+    opacity:1;
+    transform:translateY(0);
+}
+
+}
+
+/* ===============================
+   RESPONSIVE
+================================== */
+
+@media(max-width:900px){
+
+header{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:15px;
+}
+
+nav ul li{
+    margin:10px;
+}
+
+.hero img{
+    height:450px;
+}
+
+.hero-text{
+    width:90%;
+    padding:20px;
+}
+
+.hero-text h1{
+    font-size:32px;
+}
+
+.hero-text p{
+    font-size:17px;
+}
+
+.service-box{
+    flex-direction:column;
+    align-items:center;
+}
+
+section h2{
+    font-size:28px;
+}
+
+}
